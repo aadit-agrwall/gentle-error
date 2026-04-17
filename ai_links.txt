@@ -1,0 +1,35 @@
+ChatGPT (AI Chatbots) — https://chat.openai.com
+Claude (AI Chatbots) — https://claude.ai
+Gemini (AI Chatbots) — https://gemini.google.com
+Perplexity AI (AI Chatbots) — https://www.perplexity.ai
+GitHub Copilot (AI Coding Tools) — https://github.com/features/copilot
+Amazon CodeWhisperer (AI Coding Tools) — https://aws.amazon.com/codewhisperer
+Tabnine (AI Coding Tools) — https://www.tabnine.com
+Canva (AI Image Generation) — https://www.canva.com
+Adobe Firefly (AI Image Generation) — https://www.adobe.com/firefly
+Midjourney (AI Image Generation) — https://www.midjourney.com
+DALL·E 3 (AI Image Generation) — https://openai.com/dall-e
+Leonardo AI (AI Image Generation) — https://leonardo.ai
+Stable Diffusion (AI Image Generation) — https://stability.ai/stablediffusion
+Runway ML (AI Video Generation) — https://runwayml.com
+Synthesia (AI Video Generation) — https://www.synthesia.io
+Pictory (AI Video Generation) — https://pictory.ai
+ElevenLabs (AI Voice & Audio) — https://elevenlabs.io
+Suno AI (AI Voice & Audio) — https://suno.ai
+Descript (AI Voice & Audio) — https://descript.com
+Jasper AI (AI Writing Tools) — https://jasper.ai
+Copy.ai (AI Writing Tools) — https://copy.ai
+Grammarly AI (AI Writing Tools) — https://www.grammarly.com
+ChatGPT Advanced Data Analysis (AI Data Science & Analytics) — https://chat.openai.com
+Google Colab + AI (AI Data Science & Analytics) — https://colab.research.google.com
+DataRobot (AI Data Science & Analytics) — https://www.datarobot.com
+H2O.ai (AI Data Science & Analytics) — https://h2o.ai
+Notion AI (AI Productivity Tools) — https://www.notion.so/product/ai
+Zapier (AI Productivity Tools) — https://zapier.com
+Reclaim AI (AI Productivity Tools) — https://reclaim.ai
+Framer AI (AI Website Builders) — https://framer.com
+Wix AI (AI Website Builders) — https://wix.com
+AutoGPT (AI Agents & Automation) — https://github.com/Significant-Gravitas/Auto-GPT
+AgentGPT (AI Agents & Automation) — https://agentgpt.ai
+Zapier Agents (AI Agents & Automation) — https://zapier.com
+LangChain (AI Agents & Automation) — https://langchain.com
